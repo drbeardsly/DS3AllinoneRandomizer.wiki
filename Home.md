@@ -17,3 +17,5 @@ This may grow in the future.  For now, this page just contains a list of thought
     - Both Normal Enemies and Bosses (% slider)
 
 - Seed Input
+- Enemy Randomize Integration
+- Nexus Integration
