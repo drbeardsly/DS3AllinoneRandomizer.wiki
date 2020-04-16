@@ -19,3 +19,11 @@ This may grow in the future.  For now, this page just contains a list of thought
 - Seed Input
 - Enemy Randomize Integration
 - Nexus Integration
+
+## Working Towards a unified All-in-one EXE
+
+- Adding gitsubmodules for the appropriate dependent repositories
+    - SoulsFormats
+    - Item Randomizer
+
+- Calling the existing UIs for the Item and Enemy randomizer as new windows
